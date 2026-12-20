@@ -1,0 +1,13 @@
+*{box-sizing:border-box}body{width:346px;margin:0;padding:18px;background:#111821;color:#f5f8fa;font:14px/1.5 "Segoe UI",sans-serif}header,.row{display:flex;align-items:center;gap:9px}header{font-weight:700;font-size:21px;letter-spacing:-.6px}small{margin-left:auto;letter-spacing:1.5px;font-size:10px;color:#71ebca}#status{font-size:13px;margin:14px 0;color:#c6d1df}button,select,input{font:inherit;color:inherit;background:#222f40;border:1px solid #36465b;padding:8px;border-radius:8px;width:100%;min-width:0}button,summary,select{cursor:pointer}button:hover,select:hover{background:#30445a}button:disabled{opacity:.4;cursor:default}#drop{display:grid;place-items:center;text-align:center;position:relative;background:#193331;border:1px dashed #56c8ac;border-radius:12px;padding:19px 10px;margin:14px 0;color:#81ffda;overflow-wrap:anywhere}#drop:hover,#drop:focus-within{background:#204842}#file{position:absolute;inset:0;opacity:0;height:100%;cursor:pointer}span,details{color:#acbdcf;font-size:12px}section{margin:18px 0}section .row,#access{margin:9px 0}#offset,#sizeInput{text-align:center;background:#101720;color:#81ffda}details{border-top:1px solid #2a3545;margin-top:17px;padding-top:12px}summary{margin-bottom:6px}
+
+#drop{width:100%;font-weight:normal}#pending:not([hidden]){display:flex;gap:6px}#apply{background:#226153}#status{overflow-wrap:anywhere}
+#fallback{padding:8px 0}#fallback .row{margin-top:6px}#start,#pause{padding:7px 2px;font-size:12px}#apply{flex:1.65}#discard{flex:1}section{margin:10px 0}#drop{padding:11px 9px;margin:8px 0}#status{margin:8px 0}details{margin-top:8px;padding-top:6px}#clock{min-width:80px}
+#online{margin:8px 0}#online .opts{margin-top:6px}#searchQuery{flex:1}#searchBtn{width:auto;padding:8px 12px;background:#226153}#provider{flex:1.35}#lang{flex:1}#provider,#lang,#apiKey{font-size:12px;padding:6px 8px}
+#results{margin-top:8px;max-height:165px;overflow-y:auto;display:flex;flex-direction:column;gap:5px}#results[hidden]{display:none}
+.sub-item{background:#182230;border:1px solid #2e3e52;border-radius:8px;padding:7px 9px;text-align:left}
+.sub-item:hover{background:#213144;border-color:#56c8ac}
+.sub-title{font-size:12px;font-weight:600;color:#e6f4f1;display:block;overflow-wrap:anywhere}
+.sub-meta{font-size:11px;color:#99adc2;display:block;margin-top:2px;overflow-wrap:anywhere}
+.lang-pills{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.lang-pill{width:auto;padding:3px 7px;font-size:11px;border-radius:6px;background:#193331;border:1px solid #56c8ac;color:#81ffda}
+.lang-pill:hover{background:#234d46}

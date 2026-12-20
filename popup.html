@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>SubLayer</title>
+<link rel="stylesheet" href="style.css">
+<header title="SubLayer 1.3.0"><img width="32" src="48.png">SubLayer <small>v1.3.0</small></header>
+<div id="status" role="status">Looking for videos…</div>
+<select id="videos" aria-label="Choose video"></select>
+<section id="online">
+ <div class="row"><input id="searchQuery" type="search" placeholder="Search movie or show name…" aria-label="Search movie or show name"><button type="button" id="searchBtn">Search</button></div>
+ <div class="row opts"><select id="provider" aria-label="Subtitle source"><option value="subtitlecat">SubtitleCat (No key)</option><option value="wyzie">Wyzie Subs (API key)</option><option value="opensubtitles">OpenSubtitles (API key)</option></select><select id="lang" aria-label="Subtitle language"><option value="en">English</option><option value="hi">Hindi</option><option value="orig">Original</option><option value="es">Spanish</option><option value="fr">French</option><option value="de">German</option><option value="ar">Arabic</option><option value="ja">Japanese</option><option value="ko">Korean</option><option value="all">Any</option></select></div>
+ <div class="row opts" id="apiKeyRow" hidden><input id="apiKey" type="password" placeholder="Paste free API key…" aria-label="API key"></div>
+ <div id="results" hidden></div>
+</section>
+<input hidden id="file" type="file" accept=".srt,.vtt,.webvtt"><button type="button" id="drop"><b id="name">Choose subtitle file</b><span>or drop an SRT or VTT here</span></button><div id="pending" hidden><button id="apply">Apply to video</button><button id="discard">Discard file</button></div>
+<div id="fallback" hidden>
+<span>Manual overlay · independent timer. Enter the current video time. Pause or resync here after seeking.</span>
+<div class="row"><input id="clock" value="00:00" aria-label="Video time in minutes:seconds or hours:minutes:seconds"><button id="start">Start overlay</button><button id="pause" hidden>Pause</button></div></div>
+<button id="preview"  hidden>Test display</button><section><strong>Subtitle timing</strong><div class="row"><button id="minus">− 0.5 s</button><input id="offset" aria-label="Delay in seconds" type="number" step="0.1" value="0"><button id="plus">+ 0.5 s</button></div>
+<span>Negative plays earlier · Positive plays later</span></section>
+<section><strong>Subtitle size</strong><div class="row"><button type="button" id="sizeDown">A−</button><input id="sizeInput" aria-label="Subtitle size percent" type="number" min="50" max="250" step="10" value="100"><button type="button" id="sizeUp">A+</button></div>
+<span>Size in % (50% – 250%) · Default 100%</span></section>
+<div class="row"><button id="toggle">Hide</button><button id="clear">Remove</button><button id="refresh">Rescan</button></div>
+<details id="help"><summary>Missing an embedded video?</summary>Allow all HTTP and HTTPS sites once to scan embedded players. You can revoke this here. Manual overlay works without extra access.<button id="access">Enable embedded players</button></details>
+<script src="parser.js"></script><script src="online.js"></script><script src="popup.js"></script></html>
